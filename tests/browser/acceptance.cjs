@@ -99,7 +99,15 @@ group('scroll', 'Wheel, keyboard and scrollbar on every page and size', async ()
 
 group('touch', 'Swiping on a phone, also over charts and the garage', () => session({ w: 390, h: 844, touch: true }, async t => {
   const cdp = await t.context.newCDPSession(t.page);
-  const swipe = async (x, y, by) => { await cdp.send('Input.synthesizeScrollGesture', { x, y, yDistance: by, gestureSourceType: 'touch', speed: 1600 }); return t.rest(220); };
+  const swipe = async (x, y, by) => {
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y }] });
+    for (let i = 1; i <= 10; i++) {
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x, y: y + by * i / 10 }] });
+      await t.pause(20);
+    }
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    return t.rest(220);
+  };
   for (const [name, spot] of [['overview', '#hero'], ['overview', '#forecast-chart'], ['patterns', '#energy-chart'], ['patterns', '#heat'], ['lab', '#lab-chart'], ['simulator', '#stage'], ['simulator', '#load-chart'], ['methods', '#year-grid']]) {
     await t.go(name);
     await t.frame.evaluate(s => document.querySelector(s).scrollIntoView({ block: 'center', behavior: 'instant' }), spot);
@@ -150,11 +158,11 @@ group('routes', 'Sidebar, Back, links between pages, collapsed and small sidebar
     await frame.click('#back');
     await t.pause(400);
     check('Back returns to the last page and position', await frame.evaluate(() => view.dataset.page) === 'lab' && near(await t.top(), 500, 3), await t.top());
-    await page.goBack();
-    await t.pause(400);
+    await page.evaluate(() => history.back());
+    await frame.waitForFunction(() => view.dataset.page === 'patterns');
     check('the browser’s own Back works too', await frame.evaluate(() => view.dataset.page) === 'patterns' && near(await t.top(), 900, 3), await t.top());
-    await page.goForward();
-    await t.pause(400);
+    await page.evaluate(() => history.forward());
+    await frame.waitForFunction(() => view.dataset.page === 'lab');
     check('Forward works', await frame.evaluate(() => view.dataset.page) === 'lab');
 
     await t.go('overview');
