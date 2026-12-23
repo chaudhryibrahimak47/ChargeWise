@@ -1,0 +1,35 @@
+/* Exercise the same deterministic state and clock functions used by the canvas. */
+const fs = require('node:fs');
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const path = require('node:path');
+const context = vm.createContext({});
+vm.runInContext(fs.readFileSync(path.join(__dirname, '../ui/garage.js'), 'utf8'), context);
+const {vehicleState, advanceReplay} = context;
+const car = {arr: 1.25, dep: 3.5, request: 8, deadline: 5, events: [[2.5,10,4]], carry: {Immediate: 0, Guided: 0}};
+const schedule = [[2,4],[3,3]];
+const state = t => vehicleState(car,t,'Guided',schedule);
+assert.equal(state(1.249).connected,false);
+assert.equal(state(1.25).state,'Waiting');
+assert.equal(state(1.99).served,0);
+assert.equal(state(2).power,4);
+assert.equal(state(2.25).served,1);
+assert.equal(state(2.49).goal,8);
+assert.equal(state(2.5).goal,10);
+assert.equal(state(2.5).deadline,4);
+assert.equal(state(3.25).power,6);
+assert.equal(state(3.25).served,5.5);
+assert.equal(state(3.25).progress,55);
+assert.equal(state(3.5).state,'Departed · unmet');
+assert.equal(state(3.5).served,7);
+assert.equal(state(24).power,0);
+assert.deepEqual(state(3.25), state(advanceReplay(1.25,10000,12)));
+assert.deepEqual(state(3.25), state(advanceReplay(advanceReplay(1.25,60000,1),15000,4)));
+assert.equal(advanceReplay(23.99,60000,12),24);
+const immediate = vehicleState(car,3.25,'Immediate',[[2,6],[3,2]]);
+assert.equal(immediate.served,7);
+assert.equal(immediate.connected,state(3.25).connected);
+const revised = {...car,events:[[3,1,5]],carry:{Guided:1}};
+assert.equal(vehicleState(revised,4,'Guided',schedule).progress,100);
+console.log('Replay clock, event visibility, charging, departure, strategy and scrub checks passed.');
+

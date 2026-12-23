@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "hourly_index_rows": 8760,
+  "available_energy_hours": 8461,
+  "trace_sessions": 11688,
+  "forecast_alignment": "passed for both targets and all models",
+  "replay_policy_count": 6,
+  "capacity_max_kw": 60.000000000000014,
+  "same_driver_count_per_policy": 1566,
+  "recorded_departure_and_port_constraints": "passed",
+  "energy_action_reconciliation": "passed",
+  "executed_notebook_cells": 7,
+  "notebook_output_images": 9,
+  "unit_tests_passed": 16,
+  "unit_tests_failed": 0,
+  "cache_run": "Verified 31,853 source traces; reused preprocessing, forecasts and replay",
+  "browser_viewport": "1366 x 768",
+  "browser_pages_verified": [
+    "Overview",
+    "Demand patterns",
+    "Forecast lab",
+    "Charging simulator",
+    "Data and methods"
+  ],
+  "browser_interactions_verified": [
+    "historical date selection",
+    "reveal recorded actuals",
+    "month filter",
+    "seasonal decomposition",
+    "Fourier/calendar ablation",
+    "diagnostics expansion",
+    "tariff",
+    "site capacity",
+    "uncertainty-aware policy",
+    "vehicle timeline",
+    "estimated energy and dwell multipliers"
+  ],
+  "browser_notes": "Local Streamlit server launched and final Overview left open. Browser rendered plots and data tables. A separate no-data Streamlit AppTest run timed out and was stopped; real browser verification succeeded."
+}

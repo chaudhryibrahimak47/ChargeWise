@@ -1,0 +1,27 @@
+{
+  "energy": {
+    "winner": "XGBoost direct",
+    "split": {
+      "training_end_exclusive": "2019-09-01 07:00:00+00:00",
+      "validation_end_exclusive": "2019-11-01 07:00:00+00:00",
+      "test_end_exclusive": "2020-01-01 08:00:00+00:00",
+      "training_start": "2019-01-01 08:00:00+00:00"
+    },
+    "validation_mae": 4.503877563569028,
+    "test_mae": 5.145499737628339,
+    "weekly_naive_test_mae": 6.093576401565662
+  },
+  "arrivals": {
+    "winner": "XGBoost direct",
+    "split": {
+      "training_end_exclusive": "2019-09-01 07:00:00+00:00",
+      "validation_end_exclusive": "2019-11-01 07:00:00+00:00",
+      "test_end_exclusive": "2020-01-01 08:00:00+00:00",
+      "training_start": "2019-01-01 08:00:00+00:00"
+    },
+    "validation_mae": 0.7181317049772126,
+    "test_mae": 0.8103968066970588,
+    "weekly_naive_test_mae": 0.9416666666666667
+  },
+  "hourly_sha256": "bddfb64317f53717495477bd088bc3a5f0697110d9474b12a1cb1c0c6ee92ad4"
+}

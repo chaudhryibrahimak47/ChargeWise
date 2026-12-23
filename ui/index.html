@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChargeWise</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css?v=5">
+<script defer src="logic.js?v=5"></script>
+<script defer src="core.js?v=5"></script>
+<script defer src="charts.js?v=5"></script>
+<script defer src="hero.js?v=5"></script>
+<script defer src="garage.js?v=5"></script>
+<script defer src="garage3d.js?v=5"></script>
+<script defer src="overview.js?v=5"></script>
+<script defer src="patterns.js?v=5"></script>
+<script defer src="lab.js?v=5"></script>
+<script defer src="simulator.js?v=5"></script>
+<script defer src="methods.js?v=5"></script>
+<script defer src="main.js?v=5"></script>
+</head>
+<body>
+<!-- Emblem and wordmark. Editable copies are in assets/logo.svg and assets/logo-lockup.svg. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="cw-c" gradientUnits="userSpaceOnUse" x1="150" y1="106" x2="58" y2="232"><stop stop-color="#17D9A9"/><stop offset=".32" stop-color="#00997B"/><stop offset=".68" stop-color="#04A684"/><stop offset="1" stop-color="#14DBAC"/></linearGradient><linearGradient id="cw-f" gradientUnits="userSpaceOnUse" x1="62" y1="226" x2="112" y2="206"><stop stop-color="#005F52"/><stop offset=".55" stop-color="#006F60"/><stop offset="1" stop-color="#009478"/></linearGradient><linearGradient id="cw-b" gradientUnits="userSpaceOnUse" x1="118" y1="140" x2="152" y2="190"><stop stop-color="#009A79"/><stop offset="1" stop-color="#005A4D"/></linearGradient></defs><symbol id="cw-mark" viewBox="37 104.5 125 136"><path fill="url(#cw-c)" d="M149.5 109.5C141 107 134 106.3 127 106.4C79 107 39 144 39 190C39 220 60 238.6 90 238.6C95 238.6 100 238 104 236.6L112.3 209C107 210.6 102 211 97 211C80.5 211 70.3 202 70.3 187C70.3 160 94 134 119 134C123 134 126 134.3 130 135.2Z"/><path fill="url(#cw-f)" d="M71.2 197.5C67 207 61.5 215 61 224C61 228 62 231 64.5 233.2C72 237 81 238.6 90 238.6C95 238.6 100 238 104 236.6L112.3 209C107 210.6 102 211 97 211C84 211 75.5 205.8 71.2 197.5Z"/><path fill="url(#cw-b)" d="M159.8 110L139.8 163.8H158.4C160 163.8 160.5 165.1 159.6 166.3L115 223L127.6 182.4H104.1C102.8 182.4 102.3 181.2 103.2 180.1Z"/></symbol><symbol id="cw-word" viewBox="2 -78 535.9 104"><path d="M68.02 -15.77Q64.31 -8.3 56.57 -3.54Q48.83 1.22 39.06 1.22Q22.75 1.22 12.94 -7.84Q3.12 -16.89 3.12 -33.5Q3.12 -50.63 12.82 -60.91Q22.51 -71.19 37.99 -71.19Q49.12 -71.19 56.42 -66.24Q63.72 -61.28 67.63 -52.59L53.66 -47.36Q51.27 -52.69 47.53 -55.05Q43.8 -57.42 38.28 -57.42Q30.18 -57.42 24.95 -51Q19.73 -44.58 19.73 -34.62Q19.73 -24.12 25.1 -18.46Q30.47 -12.79 39.65 -12.79Q44.73 -12.79 48.54 -15.14Q52.34 -17.48 54.44 -22.07ZM122.73 0H107.35V-28.81Q107.35 -33.84 105.28 -36.52Q103.2 -39.21 99.34 -39.21Q95.24 -39.21 92.7 -36.18Q90.16 -33.15 90.16 -28.52V0H74.73V-74.02H90.16V-43.75H90.36Q92.75 -47.02 97.1 -49.12Q101.44 -51.22 105.74 -51.22Q113.75 -51.22 118.24 -46.19Q122.73 -41.16 122.73 -31.1ZM172.56 0H157.96V-5.62H157.77Q154.99 -2.2 151.25 -0.49Q147.52 1.22 142.88 1.22Q136.53 1.22 131.89 -2.71Q127.25 -6.64 127.25 -13.53Q127.25 -20.21 131.7 -24.73Q136.14 -29.25 144.78 -30.18L158.06 -31.59V-33.11Q158.06 -36.77 155.74 -38.62Q153.42 -40.48 149.96 -40.48Q146.49 -40.48 143.85 -38.87Q141.22 -37.26 139.07 -34.08L128.77 -40.23Q131.45 -44.53 137.36 -47.88Q143.27 -51.22 151.32 -51.22Q161.68 -51.22 167.12 -45.9Q172.56 -40.58 172.56 -29.88ZM158.06 -20.31V-22.22L148.1 -21.24Q144.63 -20.85 143.05 -19.31Q141.46 -17.77 141.46 -15.14Q141.46 -12.79 143.22 -11.25Q144.98 -9.72 147.66 -9.72Q152.25 -9.72 155.16 -12.72Q158.06 -15.72 158.06 -20.31ZM212.83 -36.52Q211.21 -37.06 209.65 -37.33Q208.09 -37.6 206.58 -37.6Q201.99 -37.6 199.11 -33.91Q196.22 -30.22 196.22 -23.88V0H180.79V-50H196.22V-41.11H196.42Q198.23 -46 201.55 -48.44Q204.87 -50.88 209.51 -50.88Q211.31 -50.88 212.95 -50.61Q214.58 -50.34 216.2 -49.71ZM269.2 -4.15Q269.2 8.74 261.61 16.11Q254.02 23.49 240.39 23.49Q231.95 23.49 226.26 20.63Q220.57 17.77 216.86 12.74L227.55 4.98Q229.89 8.35 232.9 10.23Q235.9 12.11 240.64 12.11Q246.69 12.11 250.23 8.52Q253.77 4.93 253.77 -1.71V-5.62H253.58Q250.89 -2.2 246.91 -0.49Q242.93 1.22 237.61 1.22Q228.62 1.22 222.52 -5.25Q216.42 -11.72 216.42 -23.58Q216.42 -36.82 223.55 -44.02Q230.68 -51.22 240.39 -51.22Q244.15 -51.22 247.72 -49.76Q251.28 -48.29 253.58 -45.36H253.77V-50H269.2ZM253.97 -24.02V-27.98Q253.97 -32.62 250.99 -35.91Q248.01 -39.21 243.32 -39.21Q238.05 -39.21 235.07 -35.25Q232.09 -31.3 232.09 -24.37Q232.09 -17.97 234.88 -14.38Q237.66 -10.79 242.98 -10.79Q247.52 -10.79 250.74 -14.31Q253.97 -17.82 253.97 -24.02ZM323.04 -20.61H290.42Q290.76 -15.77 293.76 -12.92Q296.77 -10.06 301.65 -10.06Q304.63 -10.06 307.09 -11.52Q309.56 -12.99 311.51 -15.92L322.84 -9.47Q318.54 -3.91 313.22 -1.34Q307.9 1.22 301.41 1.22Q289 1.22 282.07 -5.49Q275.14 -12.21 275.14 -24.22Q275.14 -36.67 282.36 -43.95Q289.59 -51.22 300.14 -51.22Q311.07 -51.22 317.06 -44.73Q323.04 -38.23 323.04 -25.2ZM308.73 -30.37Q308.73 -35.5 306.56 -38.06Q304.38 -40.62 300.72 -40.62Q296.33 -40.62 293.62 -37.7Q290.91 -34.77 290.32 -30.37Z" fill="#10252B" stroke="#10252B" stroke-width="1.5" stroke-linejoin="round"/><path d="M421.77 -70.02 403.65 0H385.78L374.16 -44.04Q373.72 -45.65 373.5 -46.75Q373.28 -47.85 372.99 -49.56H372.79Q372.5 -47.85 372.23 -46.7Q371.96 -45.56 371.57 -44.04L359.66 0H341.05L323.04 -70.02H340.03L350.14 -24.17Q350.43 -22.75 350.62 -21.75Q350.82 -20.75 351.16 -18.55H351.45Q351.84 -20.75 352.04 -21.63Q352.24 -22.51 352.77 -24.37L365.47 -70.02H382.36L393.84 -23.78Q394.18 -22.36 394.37 -21.46Q394.57 -20.56 394.96 -18.65H395.16Q395.5 -20.65 395.64 -21.51Q395.79 -22.36 396.18 -24.07L406.04 -70.02ZM431.87 -56.54Q427.87 -56.54 425.33 -59.01Q422.79 -61.47 422.79 -65.14Q422.79 -68.95 425.33 -71.34Q427.87 -73.73 431.87 -73.73Q435.93 -73.73 438.44 -71.34Q440.96 -68.95 440.96 -65.14Q440.96 -61.33 438.44 -58.94Q435.93 -56.54 431.87 -56.54ZM439.59 0H424.16V-50H439.59ZM445.52 -6.4 452.8 -15.77Q456.61 -12.21 459.83 -10.89Q463.05 -9.57 466.42 -9.57Q469.79 -9.57 471.57 -10.72Q473.36 -11.87 473.36 -14.11Q473.36 -15.82 471.65 -16.99Q469.94 -18.16 466.13 -18.65Q456.17 -20.12 451.92 -24.12Q447.67 -28.12 447.67 -34.57Q447.67 -41.65 452.87 -46.44Q458.07 -51.22 466.96 -51.22Q472.23 -51.22 476.92 -49.76Q481.61 -48.29 484.93 -45.31L477.46 -36.38Q474.58 -38.53 472.06 -39.53Q469.55 -40.53 466.81 -40.53Q463.74 -40.53 462.35 -39.43Q460.95 -38.33 460.95 -36.33Q460.95 -34.62 462.71 -33.45Q464.47 -32.28 468.91 -31.79Q477.7 -30.76 482.27 -26.83Q486.83 -22.9 486.83 -15.67Q486.83 -7.96 481 -3.37Q475.16 1.22 466.18 1.22Q460.07 1.22 454.65 -0.68Q449.23 -2.59 445.52 -6.4ZM537.49 -20.61H504.88Q505.22 -15.77 508.22 -12.92Q511.22 -10.06 516.11 -10.06Q519.09 -10.06 521.55 -11.52Q524.02 -12.99 525.97 -15.92L537.3 -9.47Q533 -3.91 527.68 -1.34Q522.36 1.22 515.86 1.22Q503.46 1.22 496.53 -5.49Q489.59 -12.21 489.59 -24.22Q489.59 -36.67 496.82 -43.95Q504.05 -51.22 514.59 -51.22Q525.53 -51.22 531.51 -44.73Q537.49 -38.23 537.49 -25.2ZM523.19 -30.37Q523.19 -35.5 521.02 -38.06Q518.84 -40.62 515.18 -40.62Q510.79 -40.62 508.08 -37.7Q505.37 -34.77 504.78 -30.37Z" fill="#007E75" stroke="#007E75" stroke-width="1.5" stroke-linejoin="round"/></symbol></svg>
+<a class="skip" href="#view" id="skip">Skip to content</a>
+<div class="app" id="app">
+  <aside class="side" id="side">
+    <button class="lockup" type="button" id="lockup" aria-label="ChargeWise, go to Overview">
+      <svg class="lockup-mark" aria-hidden="true"><use href="#cw-mark"/></svg>
+      <svg class="lockup-word" aria-hidden="true"><use href="#cw-word"/></svg>
+    </button>
+    <button class="side-toggle" type="button" id="side-toggle"></button>
+    <nav class="nav" id="nav" aria-label="Pages"></nav>
+    <svg class="side-art" id="side-art" viewBox="0 0 232 150" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <footer class="side-foot"><strong>DS-473 · Group 16</strong><span>Air University</span></footer>
+  </aside>
+  <!-- The only element that scrolls. Streamlit disables scrolling on the frame itself. -->
+  <div class="scroll" id="scroll" tabindex="-1">
+    <header class="bar" id="bar">
+      <div class="bar-left">
+        <button class="icon-btn menu-btn" type="button" id="menu" aria-label="Open navigation" aria-controls="side" aria-expanded="false"></button>
+        <button class="icon-btn back-btn" type="button" id="back" aria-label="Go back" hidden></button>
+        <span class="bar-title" id="bar-title">Overview</span>
+      </div>
+      <div class="bar-right" id="bar-tools"></div>
+      <div class="progress" id="progress" hidden><i></i></div>
+    </header>
+    <main class="view" id="view">
+      <div class="boot" role="status" aria-label="Loading saved results">
+        <div class="bone bone-hero"></div>
+        <div class="bone-row"><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i></div>
+        <div class="bone-row two"><i class="bone tall"></i><i class="bone tall"></i></div>
+      </div>
+    </main>
+  </div>
+  <div class="scrim" id="scrim" hidden></div>
+</div>
+<div class="notice" id="notice" role="status" hidden></div>
+<div id="layer"></div>
+<div class="tip" id="tip" aria-hidden="true" hidden></div>
+<div class="sr" id="live" aria-live="polite"></div>
+<dialog class="dialog" id="dialog" aria-labelledby="dialog-title"></dialog>
+</body>
+</html>

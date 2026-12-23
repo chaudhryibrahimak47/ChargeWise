@@ -1,0 +1,605 @@
+{
+  "year": 2019,
+  "source_commit_or_hash": "abb7cf15cc7108913e965d4375cc7270d532b65f",
+  "archive_observed_first": "2018-05-01 00:31:59+00:00",
+  "archive_observed_last": "2020-12-03 03:24:48+00:00",
+  "study_start": "2019-01-01 08:00:00+00:00",
+  "study_end_exclusive": "2020-01-01 08:00:00+00:00",
+  "traces_overlapping": 11688,
+  "stations": 54,
+  "duplicate_session_ids": 0,
+  "files_unreadable": [
+    {
+      "file": "2-39-123-23-2019-07-11T18-29-20-830870.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-123-23-2019-09-13T17-13-13-753004.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-123-23-2020-03-05T17-53-34-213013.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-124-22-2018-08-24T15-28-27-888045.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-124-22-2018-09-22T02-28-02-828700.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-124-22-2018-12-04T04-35-53-878279.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-124-22-2019-11-13T19-12-48-603127.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-125-21-2018-09-28T00-34-46-834370.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-125-21-2019-07-03T22-29-40-613620.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-126-20-2018-05-03T01-33-53-608588.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-126-20-2018-08-07T00-09-32-706337.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-126-20-2018-10-22T01-13-05-732331.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-126-560-2018-06-27T23-53-38-794757.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-127-19-2018-08-24T15-20-35-653650.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-127-19-2018-10-11T02-54-56-551325.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-128-18-2018-09-10T15-27-29-835977.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-128-18-2018-09-30T14-56-31-730813.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-128-18-2018-09-30T14-56-39-646654.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-128-18-2018-11-05T17-26-20-716482.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-128-18-2019-01-12T19-21-39-628433.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-128-18-2020-01-13T03-14-08-522962.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-128-18-2020-01-23T01-15-25-082245.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-129-17-2018-07-15T17-45-58-301360.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-129-17-2018-07-16T16-11-54-550933.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-129-17-2018-09-30T00-33-01-595480.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-129-17-2019-03-05T21-18-14-600163.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-129-563-2018-05-03T16-01-11-816307.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-130-31-2018-07-14T05-14-15-607144.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-130-31-2018-09-06T03-43-26-912913.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-130-31-2019-08-16T15-39-57-882790.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-130-564-2018-06-30T07-00-59-889627.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-131-30-2018-07-18T01-20-37-849234.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-131-30-2018-09-20T00-05-44-708614.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-131-30-2019-02-17T00-48-19-808516.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-138-29-2018-05-15T02-49-57-704494.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-138-29-2018-09-26T22-04-17-697044.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-138-566-2018-05-03T16-08-55-901619.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-138-566-2018-05-15T16-08-59-608105.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-139-28-2018-06-06T00-42-30-778160.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-139-28-2018-06-22T14-36-46-679581.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-139-28-2019-05-20T14-27-44-537687.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-139-28-2019-07-03T04-40-48-607046.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-139-28-2019-08-17T02-21-53-872599.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-139-567-2018-08-30T00-26-26-923872.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-360-2018-12-06T06-38-08-850660.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-360-2018-12-06T06-38-18-869018.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-360-2018-12-06T06-39-05-602960.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-360-2018-12-06T06-39-25-834954.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-360-2018-12-06T06-40-22-550095.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-361-2018-11-10T17-56-05-648475.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-361-2018-12-06T06-38-50-700733.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-361-2018-12-06T06-39-43-915232.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-361-2020-03-05T17-45-21-026304.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-362-2018-08-06T01-34-14-800043.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-362-2018-12-06T06-40-16-930671.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-363-2018-12-06T06-39-24-638307.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-363-2018-12-06T06-39-29-724209.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-363-2018-12-06T06-39-33-613583.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-363-2018-12-06T06-40-21-934380.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-363-2018-12-06T06-40-59-822969.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-364-2018-09-24T22-10-29-625270.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-364-2018-09-24T22-16-31-884246.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-365-2018-12-06T06-38-38-609176.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-365-2018-12-06T06-40-09-954029.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-365-2018-12-06T06-40-35-528811.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-366-2018-05-17T05-48-01-002499.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-366-2018-10-06T22-47-04-865943.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-366-2018-12-06T06-38-02-509464.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-366-2018-12-06T06-38-38-753618.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-366-2018-12-06T06-38-41-885649.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-366-2018-12-06T06-38-55-697782.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-366-2018-12-06T06-39-20-908832.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-366-2018-12-06T06-39-51-784089.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-366-2018-12-06T06-39-58-795559.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-366-2018-12-06T06-40-09-515788.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-366-2018-12-06T06-40-53-698428.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-367-2018-12-06T06-37-52-673109.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-367-2018-12-06T06-38-55-565878.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-367-2018-12-06T06-39-20-617169.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-367-2018-12-06T06-39-48-874010.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-367-2018-12-06T06-40-23-708119.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-367-2018-12-06T06-40-38-805609.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-367-2018-12-06T06-40-53-535860.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-78-367-2018-12-06T06-40-59-544431.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-376-2018-08-02T03-19-12-715767.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-376-2020-02-20T23-05-36-082701.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-377-2018-09-28T11-45-23-795675.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-377-2018-11-28T21-52-22-918046.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-378-2018-10-02T19-36-01-790944.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-378-2018-10-12T00-51-26-945925.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-378-2019-07-03T16-18-15-669023.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-378-2019-12-13T02-09-44-743669.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-379-2018-05-23T20-06-36-537412.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-379-2018-05-29T02-04-48-851439.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-380-2018-07-21T23-06-54-800359.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-380-2018-08-29T05-14-09-842685.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-383-2018-11-16T18-42-08-602812.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-79-383-2018-11-19T00-36-39-744860.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-81-4550-2020-10-29T23-20-31-078005.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-81-4550-2020-11-23T02-58-34-884658.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-81-4550-2020-12-01T19-34-30-790534.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-83-386-2019-01-18T00-36-57-789152.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-88-24-2018-06-20T03-45-44-682855.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-88-24-2018-11-05T20-27-09-559361.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-88-24-2019-02-20T17-00-14-789277.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-88-24-2019-02-21T02-51-02-692029.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-89-25-2018-10-07T18-13-25-802519.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-89-25-2019-11-07T23-47-18-702572.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-89-439-2018-05-15T16-22-47-573712.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-89-439-2018-07-05T23-14-22-547234.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-90-26-2019-07-11T19-33-33-047633.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-90-440-2018-06-02T16-53-44-808724.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-90-440-2018-08-21T16-24-24-771657.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-91-437-2018-09-14T14-43-13-718707.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-92-436-2018-07-20T17-57-36-560711.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-92-436-2019-05-29T15-21-21-957720.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-95-27-2018-08-03T02-20-09-554441.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-95-27-2018-09-01T14-27-11-865416.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-95-27-2019-09-17T15-49-54-815801.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-95-444-2019-08-08T02-14-23-585320.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    },
+    {
+      "file": "2-39-95-444-2019-11-22T17-52-36-593451.csv.gz",
+      "error": "Invalid trace timestamp or insufficient data"
+    }
+  ],
+  "invalid_intervals": 756,
+  "duplicate_timestamps": 4178,
+  "energy_anomaly_traces": 0,
+  "power_fallback_traces": 348,
+  "unavailable_energy_traces": 0,
+  "bridged_partial_traces": 0,
+  "availability_assumption": "Zero activity on covered local dates without overlapping measured activity; trace-free dates and energy-changing invalid intervals unavailable. Terminal counter resets are excluded; missing energy uses measured power or zero current when possible. Small cumulative increments allow sampling jitter.",
+  "summed_allocated_kwh": 93967.29212637585,
+  "session_allocated_kwh": 93967.29212637586,
+  "available_hours": 8461,
+  "monthly": [
+    {
+      "month": "2019-01",
+      "hours": 744,
+      "available": 716,
+      "measured_kwh": 9410.723473974112,
+      "arrivals": 1055.0
+    },
+    {
+      "month": "2019-02",
+      "hours": 672,
+      "available": 633,
+      "measured_kwh": 8055.379817181625,
+      "arrivals": 1047.0
+    },
+    {
+      "month": "2019-03",
+      "hours": 743,
+      "available": 729,
+      "measured_kwh": 8381.732791061575,
+      "arrivals": 1055.0
+    },
+    {
+      "month": "2019-04",
+      "hours": 720,
+      "available": 693,
+      "measured_kwh": 7897.201274035159,
+      "arrivals": 1100.0
+    },
+    {
+      "month": "2019-05",
+      "hours": 744,
+      "available": 730,
+      "measured_kwh": 7966.54919267056,
+      "arrivals": 1057.0
+    },
+    {
+      "month": "2019-06",
+      "hours": 720,
+      "available": 704,
+      "measured_kwh": 6865.903789470529,
+      "arrivals": 977.0
+    },
+    {
+      "month": "2019-07",
+      "hours": 744,
+      "available": 723,
+      "measured_kwh": 6200.522137350477,
+      "arrivals": 911.0
+    },
+    {
+      "month": "2019-08",
+      "hours": 744,
+      "available": 705,
+      "measured_kwh": 6468.7644480333165,
+      "arrivals": 946.0
+    },
+    {
+      "month": "2019-09",
+      "hours": 720,
+      "available": 689,
+      "measured_kwh": 6605.845950181764,
+      "arrivals": 933.0
+    },
+    {
+      "month": "2019-10",
+      "hours": 744,
+      "available": 722,
+      "measured_kwh": 7707.19623447808,
+      "arrivals": 1038.0
+    },
+    {
+      "month": "2019-11",
+      "hours": 721,
+      "available": 712,
+      "measured_kwh": 6625.087885353121,
+      "arrivals": 864.0
+    },
+    {
+      "month": "2019-12",
+      "hours": 744,
+      "available": 705,
+      "measured_kwh": 5039.816258600075,
+      "arrivals": 703.0
+    }
+  ],
+  "driver_inputs": {
+    "metadata_source": "sessions.json",
+    "metadata_records": 10674,
+    "matched": 10501,
+    "unmatched_trace_records": 1187,
+    "conflicting_matches": 82,
+    "unmatched_metadata_records": 173,
+    "request_events": 10642,
+    "drivers_with_events": 8957,
+    "median_abs_trace_vs_metadata_kwh": 0.0005022221999979593
+  },
+  "hourly_sha256": "bddfb64317f53717495477bd088bc3a5f0697110d9474b12a1cb1c0c6ee92ad4"
+}

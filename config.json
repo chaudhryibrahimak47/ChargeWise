@@ -1,0 +1,11 @@
+{
+  "site_capacity_kw": 60,
+  "port_limit_kw": 6.6,
+  "assumed_dwell_hours": 8,
+  "peak_penalty_dollars_per_kw": 0.30,
+  "shortfall_penalty_dollars_per_kwh": 12,
+  "off_peak_dollars_per_kwh": 0.13,
+  "peak_dollars_per_kwh": 0.37,
+  "peak_start_local_hour": 16,
+  "peak_end_local_hour": 21
+}

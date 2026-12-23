@@ -1,0 +1,11 @@
+{
+  "metadata_source": "sessions.json",
+  "metadata_records": 10674,
+  "matched": 10501,
+  "unmatched_trace_records": 1187,
+  "conflicting_matches": 82,
+  "unmatched_metadata_records": 173,
+  "request_events": 10642,
+  "drivers_with_events": 8957,
+  "median_abs_trace_vs_metadata_kwh": 0.0005022221999979593
+}
