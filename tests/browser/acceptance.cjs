@@ -7,7 +7,7 @@
                        node tests/browser/acceptance.cjs --failures      print only what failed
 
    The process ends with code 1 when a check fails. */
-const { launch, open } = require('./app.cjs');
+const { launch, open, componentFrame } = require('./app.cjs');
 
 const PAGES = ['overview', 'patterns', 'lab', 'simulator', 'methods'];
 const SIZES = [[1366, 768], [1440, 900], [1920, 1080], [390, 844]];
@@ -34,7 +34,7 @@ async function session(options, run) {
 /* ---------- Scrolling ---------- */
 group('frame', 'One scroll owner and a frame that fills the window', () => session({ w: 1440, h: 900 }, async t => {
   const { page, frame } = t;
-  const host = await page.evaluate(() => { const r = document.querySelector('iframe[title*="chargewise"]').getBoundingClientRect(); return { rect: [r.x, r.y, r.width, r.height], win: [0, 0, innerWidth, innerHeight], extra: document.scrollingElement.scrollHeight - innerHeight }; });
+  const host = await frame.parentFrame().evaluate(() => { const r = document.querySelector('iframe[title*="chargewise"]').getBoundingClientRect(); return { rect: [r.x, r.y, r.width, r.height], win: [0, 0, innerWidth, innerHeight], extra: document.scrollingElement.scrollHeight - innerHeight }; });
   check('the app fills the window exactly', String(host.rect) === String(host.win), host.rect.join(', '));
   check('the page around the app has nothing to scroll', host.extra <= 0, host.extra);
   check('keyboard focus starts inside the app', await frame.evaluate(() => document.hasFocus()));
@@ -182,7 +182,7 @@ group('routes', 'Sidebar, Back, links between pages, collapsed and small sidebar
     await t.pause(550);
     check('a collapsed item shows its name', await t.text('.hint') === 'Forecast Lab');
     await page.reload();
-    const again = await (await page.waitForSelector('iframe[title*="chargewise"]')).contentFrame();
+    const again = await componentFrame(page);
     await again.waitForSelector('#view[data-page] h1', { timeout: 60000 });
     check('the choice survives a reload', await again.evaluate(() => document.body.classList.contains('slim')));
   });
@@ -389,7 +389,8 @@ group('lab', 'Forecast Lab: ranking, errors, days, parts and ranges', () => sess
   await t.choose('#lab-rival', 'Weekly naïve');
   await frame.click('#lab-show');
   const errors = await frame.evaluate(() => { const r = D.forecast[ui.model].filter(x => x.actual !== null), mae = mean(r.map(x => Math.abs(x.forecast - x.actual))); return { bars: document.querySelectorAll('#lab-errors .bar').length, n: r.length, mae, saved: S.dailyErrors[ui.model][S.dates.indexOf(D.date)][0], text: document.querySelector('#lab-finding').textContent }; });
-  check('one error bar per measured hour and model', errors.bars >= errors.n * 2 - 2 && errors.bars <= errors.n * 2, errors.bars + ' bars, ' + errors.n + ' hours');
+  const nonzeroErrors = await frame.evaluate(() => [ui.model, ui.rival].flatMap(model => D.forecast[model]).filter(row => row.actual !== null && row.forecast !== row.actual).length);
+  check('one bar for each nonzero measured forecast error', errors.bars === nonzeroErrors, errors.bars + ' bars, ' + errors.n + ' measured hours');
   check('the average miss agrees with the saved daily score', near(errors.mae, errors.saved, 1e-6) && errors.text.includes(errors.mae.toFixed(2)), errors.mae.toFixed(3));
   await frame.click('#lab-peak');
   await t.pause(400);
@@ -499,7 +500,10 @@ group('patterns', 'Demand Patterns: periods, gaps, filters, the week and the par
   check('the decomposition moves and widens', from !== later && await t.text('#parts-when') === 'All of 2019' && await frame.isDisabled('#parts-next'), from + ', ' + later);
   await frame.evaluate(() => { for (const id of ['#acf-more']) document.querySelector(id).open = true; });
   await t.pause(200);
-  check('the correlation charts open', await frame.evaluate(() => document.querySelectorAll('#acf .bar').length === 192 && document.querySelectorAll('#pacf .bar').length === 192));
+  check('the correlation charts show every nonzero lag', await frame.evaluate(() => ['acf', 'pacf'].every(key => {
+    const lags = B.correlation[key].slice(1);
+    return lags.length === 192 && document.querySelectorAll('#' + key + ' .bar').length === lags.filter(value => value !== 0).length;
+  })));
 }));
 
 /* ---------- Simulator ---------- */

@@ -3,10 +3,12 @@
 ![ChargeWise](ui/assets/logo-lockup.svg)
 
 **Multi-Seasonal EV Charging Demand Forecasting and Intelligent Charging Optimization**  
-DS-473 Time Series Analysis · Air University  
+BS Data Science · DS-473 Time Series Analysis · Air University Islamabad  
 Chaudhry Ibrahim Asad Khan · 242879 · Group 16
 
 ChargeWise predicts the next 24 elapsed hours of recorded electricity demand at Caltech California Garage 01 and uses separate forecasts of vehicle arrivals to schedule charging. Historic demand is measured. The charging replay is a counterfactual scenario using recorded arrivals and departures where matched, driver request revisions only when available, and training-period estimates for missing inputs.
+
+[Open the live ChargeWise dashboard](https://chargewise-ev.streamlit.app/)
 
 ## Objectives and presentation
 
@@ -44,7 +46,7 @@ Run this from the project folder in PowerShell. The verified data and trained re
 .\.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1 --server.port 8516
 ```
 
-Open [ChargeWise on this computer](http://127.0.0.1:8516). It opens on **20 November 2019**, a held-out day where reserving room for expected arrivals changed the schedule. The [Round 3 audit](reports/round3_audit.md) records the measured-energy bug and the matched charging results. [ROUND3_DEMO.md](ROUND3_DEMO.md), [DEMO.md](DEMO.md) and the [Round 3 screenshots](reports/screenshots/round3/) describe the previous interface.
+Open [ChargeWise on this computer](http://127.0.0.1:8516). It opens on **20 November 2019**, a held-out day where reserving room for expected arrivals changed the schedule. The [Round 3 audit](reports/round3_audit.md) records the measured-energy bug and the matched charging results. [DEMO.md](DEMO.md) provides the presentation walkthrough.
 
 ## Rebuild from a clean checkout
 

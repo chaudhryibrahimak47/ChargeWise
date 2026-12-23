@@ -59,7 +59,7 @@ Pages.methods = {
       '<section class="panel" id="downloads"><h2>Take the results with you</h2><p class="lead">The files behind every chart. Session codes are anonymous.</p><div class="link-list files">' + [
         ['hourly.csv', 'Hourly demand', 'Energy, arrivals and availability'], ['predictions_energy.csv', 'Demand forecasts', 'All models, with ranges'], ['metrics_energy.csv', 'Demand scores', 'All models, both periods'],
         ['predictions_arrivals.csv', 'Arrival forecasts', 'Cars per hour'], ['metrics_arrivals.csv', 'Arrival scores', 'All models, both periods'], ['replay_metrics.csv', 'Charging results', 'Six strategies, ' + S.dates.length + ' days'], ['data_quality.md', 'Data quality report', 'Checks and monthly coverage']
-      ].map(([file, name, text]) => '<a href="/app/static/' + file + '" download="' + file + '"><span><b>' + name + '</b><small>' + text + '</small></span><em>' + file.split('.')[1].toUpperCase() + '</em>' + icon('download') + '</a>').join('') + '</div></section></div>' +
+      ].map(([file, name, text]) => '<a href="../../app/static/' + file + '" download="' + file + '"><span><b>' + name + '</b><small>' + text + '</small></span><em>' + file.split('.')[1].toUpperCase() + '</em>' + icon('download') + '</a>').join('') + '</div></section></div>' +
       '<button type="button" class="next-link" data-next="overview"><span><small>Back to the start</small>When will charging demand peak?</span>' + icon('right') + '</button></div>'));
 
     $('#kpi-span').onclick = () => go('patterns');

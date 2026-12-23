@@ -23,19 +23,29 @@ async function launch() {
   return chromium.launch(options);
 }
 
-// Opens the app in a fresh profile. `problems` collects script errors, failed requests and calls to other hosts.
+// Community Cloud embeds the Streamlit page in another frame.
+async function componentFrame(page) {
+  const isComponent = frame => frame.url().includes('/component/app.chargewise_console/');
+  return page.frames().find(isComponent) ?? await page.waitForEvent('framenavigated', {
+    predicate: isComponent, timeout: 90000
+  });
+}
+
+// Opens the app in a fresh profile, locally or at a deployed Community Cloud URL.
 async function open(browser, { w = 1440, h = 900, port = 8516, reduced = false, touch = false, scale = 1 } = {}) {
   const context = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: scale, reducedMotion: reduced ? 'reduce' : 'no-preference', hasTouch: touch, acceptDownloads: true }),
-    page = await context.newPage(), problems = [], home = 'http://127.0.0.1:' + port;
+    page = await context.newPage(), problems = [], hosted = process.env.CHARGEWISE_TEST_URL,
+    home = hosted || 'http://127.0.0.1:' + port;
   page.on('pageerror', e => problems.push('error: ' + e.message));
   page.on('console', m => {
+    if (hosted && !m.location().url.includes('/component/app.chargewise_console/')) return;
     // Streamlit itself prints two browser notes about its iframe permissions.
     if (['error', 'warning'].includes(m.type()) && !/Unrecognized feature|escape its sandboxing/.test(m.text())) problems.push(m.type() + ': ' + m.text().slice(0, 200));
   });
-  page.on('request', r => { if (!/^(data:|blob:|about:)/.test(r.url()) && !r.url().startsWith(home) && !r.url().startsWith(home.replace('http', 'ws'))) problems.push('outside request: ' + r.url()); });
-  page.on('response', r => { if (r.status() >= 400) problems.push('HTTP ' + r.status() + ' ' + r.url()); });
-  await page.goto(home);
-  const frame = await (await page.waitForSelector('iframe[title*="chargewise"]', { timeout: 90000 })).contentFrame();
+  page.on('request', r => { if (!hosted && !/^(data:|blob:|about:)/.test(r.url()) && !r.url().startsWith(home) && !r.url().startsWith(home.replace('http', 'ws'))) problems.push('outside request: ' + r.url()); });
+  page.on('response', r => { if (r.status() >= 400 && (!hosted || r.url().startsWith(new URL(home).origin + '/~/+/'))) problems.push('HTTP ' + r.status() + ' ' + r.url()); });
+  await page.goto(home, { waitUntil: 'domcontentloaded' });
+  const frame = await componentFrame(page);
   await frame.waitForSelector('#view[data-page] h1', { timeout: 90000 });
   await page.waitForTimeout(500);
 
@@ -85,4 +95,4 @@ async function open(browser, { w = 1440, h = 900, port = 8516, reduced = false, 
   return t;
 }
 
-module.exports = { ROOT, launch, open };
+module.exports = { ROOT, launch, open, componentFrame };
